@@ -1,7 +1,7 @@
 # urbproxy
 
 urban vpn gives out free proxies through its browser extension. this does the same thing without the extension.
-not official!!! i didn't find this out either, @generelschwerz did, about five years ago. creds to him!!!
+not official!!! i didn't find this out either, @generelschwerz did, about five years ago. creds to him!!! (and a lot of deepseek for the micro-optimizations)
 
 ```
 pip install urbproxy
