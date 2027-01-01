@@ -53,7 +53,3 @@ harvesting reprobes what you already have before replacing it, so decent nodes s
 needs requests.
 python 3.9 or newer.
 urban vpn can change their api whenever they feel like it. if a run suddenly returns nothing, that's probably why. i will be maintaining this, though.
-
-## license
-
-mit
