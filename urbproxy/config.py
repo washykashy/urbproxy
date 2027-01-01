@@ -2,7 +2,7 @@ import os
 
 import requests
 
-app = 'URBAN_SHIELD_BROWSER_EXTENSION'
+app = 'URBAN_VPN_BROWSER_EXTENSION'
 api = 'https://api-pro.urban-vpn.com/rest/v1/'
 stats = 'https://stats.urban-vpn.com/api/rest/v2/'
 ua = ('mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 '
